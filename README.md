@@ -12,7 +12,7 @@ Push to `main`. `.github/workflows/pages.yml` publishes this directory through G
 
 ## App Store link
 
-Update `appStoreUrl` once in `site.js` with the official `https://apps.apple.com/...` listing URL. Until then, every CTA displays a non-clickable Coming Soon state. Do not guess the listing URL. An official Apple badge can replace the text CTA once a public listing exists.
+The [official App Store listing](https://apps.apple.com/us/app/vestige-exploring-roman-ruins/id6830032858) is linked directly from the homepage hero and both navigation menus on every page. The links work without JavaScript.
 
 ## Support email
 
